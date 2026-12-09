@@ -16,6 +16,7 @@ import Cart from "./pages/Cart";
 import Login from "./pages/Login";
 import Ventas from "./pages/Ventas";
 
+import AdminProductos from "./pages/AdminProductos";
 import { CartProvider } from "./context/CartContext";
 
 function App() {
@@ -83,7 +84,15 @@ function App() {
             </ProtectedRoute>
           }
         />
-      </Routes>
+              {/* Solo administrador: mantenedor de productos */}
+        <Route
+          path="/admin/productos"
+          element={
+            <ProtectedRoute rolesPermitidos={["ADMINISTRADOR"]}>
+              <AdminProductos />
+            </ProtectedRoute>
+          }
+        />      </Routes>
     </CartProvider>
   );
 }

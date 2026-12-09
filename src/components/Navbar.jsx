@@ -156,6 +156,14 @@ function Navbar() {
               </li>
             )}
 
+            {/* PRODUCTOS ADMINISTRATIVOS */}
+            {esAdministrador && (
+              <li className="nav-item">
+                <NavLink className="nav-link" to="/admin/productos" onClick={cerrarMenu}>
+                  Administrar productos
+                </NavLink>
+              </li>
+            )}
             {/* CITAS: SOLO ADMINISTRADOR */}
             {esAdministrador && (
               <li className="nav-item">

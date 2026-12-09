@@ -1,4 +1,4 @@
-import { apiFetch } from "./apiFetch";
+import { apiFetch } from "./apiFetch.js";
 
 // GET: Listar citas
 export async function obtenerCitas() {
